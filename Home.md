@@ -11,7 +11,9 @@ Card:
 
 
 Conversation:
-	1) We want to add this essential functionality in order for the player to be able to play the game.
+
+
+        1) We want to add this essential functionality in order for the player to be able to play the game.
         2) Adding this will help increase the ability to win as the cards need to be shuffled around to remove other cards
         3) Having 52 card objects will make a complete deck so that the game can be played correctly
         4) Check the board and see if there are any valid moves left and if there are any cards left in the deck. This
@@ -20,6 +22,8 @@ Conversation:
 
 
 Confirmation:
+
+
         1) Use the deal button provided to see if cards are added to the columns. Check if the four columns are not empty
            and if they are not empty, the test has passed.
         2) Have an empty column x and move a card to it. Check if column x is empty, if it is empty the test has not
